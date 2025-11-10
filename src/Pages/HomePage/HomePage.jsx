@@ -26,7 +26,7 @@ const HomePage = ({ addToCart }) => {
           </button>
         </div>
         <div className="hero-image">
-          <img src="/public/assets/Background image.jpg" alt="Delicious Food" />
+          <img src="/assets/Background%20image.jpg" alt="Delicious Food" />
         </div>
       </section>
 
@@ -35,12 +35,12 @@ const HomePage = ({ addToCart }) => {
         <h2 className="ad-title">🎁 Advisements</h2>
         <div className="app-ad-list">
           {[
-            { name: "Burger", img: "/public/assets/burger.jpg" },
-            { name: "Pizza", img: "/public/assets/pizza.jpg" },
-            { name: "Dessert", img: "/public/assets/dessert.jpg" },
-            { name: "Salad Bowl", img: "/public/assets/Salad Bowl Bonanza.jpg" },
-            { name: "Pasta", img: "/public/assets/Pasta Perks.jpg" },
-            { name: "Bubble Tea", img: "/public/assets/Bubble Tea Treat 1.jpg .jpg" },
+            { name: "Burger", img: "/assets/burger.jpg" },
+            { name: "Pizza", img: "/assets/pizza.jpg" },
+            { name: "Dessert", img: "/assets/dessert.jpg" },
+            { name: "Salad Bowl", img: "/assets/Salad%20Bowl%20Bonanza.jpg" },
+            { name: "Pasta", img: "/assets/Pasta%20Perks.jpg" },
+            { name: "Bubble Tea", img: "/assets/Bubble%20Tea%20Treat%201.jpg" },
           ].map((item, index) => (
             <div key={index} className="app-ad-card">
               <img src={item.img} alt={item.name} className="app-ad-image" />
@@ -69,15 +69,15 @@ const HomePage = ({ addToCart }) => {
         <h2>🍽 Browse Categories</h2>
         <div className="category-list">
           <div className="category-card">
-            <img src="/public/assets/pizza.jpg" alt="Pizza" />
+            <img src="/assets/pizza.jpg" alt="Pizza" />
             <h3>Pizza</h3>
           </div>
           <div className="category-card">
-            <img src="/public/assets/Cheeseburger.jpg" alt="Burgers" />
+            <img src="/assets/Cheeseburger.jpg" alt="Burgers" />
             <h3>Burgers</h3>
           </div>
           <div className="category-card">
-            <img src="/public/assets/Brownie.jpg" alt="Brownie" />
+            <img src="/assets/Brownie.jpg" alt="Brownie" />
             <h3>Brownie</h3>
           </div>
         </div>
@@ -89,26 +89,26 @@ const HomePage = ({ addToCart }) => {
         <p>Hand-picked dishes just for you</p>
         <div className="special-list">
           <div className="special-card">
-            <img src="/public/assets/Sandwich.jpg" alt="Sandwich" />
+            <img src="/assets/Sandwich.jpg" alt="Sandwich" />
             <h3>Sandwich</h3>
             <p>$12</p>
             <button
               className="app-ad-button"
               onClick={() =>
-                handleOrderClick("Sandwich", "$12", "/public/assets/Sandwich.jpg")
+                handleOrderClick("Sandwich", "$12", "/assets/Sandwich.jpg")
               }
             >
               Order Now
             </button>
           </div>
           <div className="special-card">
-            <img src="/public/assets/Ice Cream.jpg" alt="Ice Cream" />
+            <img src="/assets/Ice%20Cream.jpg" alt="Ice Cream" />
             <h3>Ice Cream</h3>
             <p>$5</p>
             <button
               className="app-ad-button"
               onClick={() =>
-                handleOrderClick("Ice Cream", "$5", "/public/assets/Ice Cream.jpg")
+                handleOrderClick("Ice Cream", "$5", "/assets/Ice%20Cream.jpg")
               }
             >
               Order Now
